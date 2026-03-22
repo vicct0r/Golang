@@ -1,0 +1,28 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build output
+**/bin/
+**/dist/
+
+# Go test artifacts
+*.test
+*.out
+
+# Go module cache
+vendor/
+
+# Environment variables
+.env
+.env.*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+*.swp
+*.swo

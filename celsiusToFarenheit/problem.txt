@@ -1,0 +1,10 @@
+CONVERSOR DE TEMPERATURA COM HISTORICO.
+
+Escreva um programa em Go que faça o seguinte em ordem:
+
+Primeiro, pergunta ao usuário quantas temperaturas ele quer converter. 
+
+Segundo, entra em um loop e para cada iteração pede um valor em Celsius, 
+converte para Fahrenheit e armazena o resultado. 
+
+Terceiro, ao final do loop, imprime todas as conversões no formato XºC → YºF.
