@@ -13,12 +13,6 @@ nome-do-algoritmo/
 └── problem.txt    # Enunciado / descrição do problema
 ```
 
-## Algoritmos
-
-| Pasta | Descrição |
-|---|---|
-| [celsiusToFarenheit](./celsiusToFarenheit/) | Conversor de Celsius para Fahrenheit com histórico de conversões |
-
 ## Como executar
 
 Navegue até a pasta do algoritmo e rode:

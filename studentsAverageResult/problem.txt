@@ -1,0 +1,10 @@
+Escreva um programa que faça o seguinte. 
+Primeiro, pergunta quantos estudantes serão cadastrados. 
+
+Depois, para cada estudante, pede o nome e três notas (N1, N2, N3). 
+Calcula a média aritmética das três notas e armazena tudo junto. 
+Ao final, imprime um relatório com cada estudante no formato Nome | Média: X.XX | Situação: Aprovado/Reprovado, 
+onde aprovado é média maior ou igual a 6.0.
+
+O cálculo da média deve estar em uma função separada — não dentro do main. 
+Essa função recebe as três notas e retorna a média como float64.
